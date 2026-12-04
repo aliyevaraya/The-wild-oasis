@@ -54,7 +54,7 @@
     return data;
   }
 
-  export async function deleteCabin(id) {
+  export async function deleteCabinApi(id) {
     const { data, error } = await supabase.from("cabins").delete().eq("id", id);
 
     if (error) {
